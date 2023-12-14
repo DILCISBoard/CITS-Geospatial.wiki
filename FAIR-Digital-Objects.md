@@ -1,3 +1,5 @@
+_See also https://github.com/DILCISBoard/CITS-Geospatial/wiki/Related-guidelines for other related guidelines_
+
 # FAIR Digital Object Framework
 
 https://www.go-fair.org/today/fair-digital-framework/
