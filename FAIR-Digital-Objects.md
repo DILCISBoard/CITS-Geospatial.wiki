@@ -11,7 +11,7 @@ https://docs.google.com/document/d/11FmDxgncy-LynQqTlvxFProW-i5Il7JBFtp7ELyztlg/
 - The signatories declare that they support the notion of the FAIR Digital Object Framework and**investments for its further specification and implementation**. We also support the building of an international organization to drive the specification and implementation work: (1) to determine an appropriate organizational structure for the FDO work and (2) to complete work on specification and implementations.
     - Signatories include: Barbara Magagna, **Environment Agency Austria**, 24-01-2020
 
-## Fair Digital Objects Forum https://fairdo.org/ 
+# Fair Digital Objects Forum https://fairdo.org/ 
 
 - The first international conference took place 26-28 October 2022 in Leiden
 - Next event: Berlin 19-21 March 2024 https://fairdo.org/fdof-summit-2024/ at the Museum für Naturkunde Berlin, Leibniz Institute for Evolution and Biodiversity Science.
