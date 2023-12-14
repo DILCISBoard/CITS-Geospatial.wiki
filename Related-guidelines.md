@@ -1,4 +1,4 @@
-# Related guidelines 
+# Other guidelines for long‐term archiving of geodata
 
 ## German "Leitlinien zur bundesweit einheitlichen Archivierung von Geobasisdaten"  
 
@@ -15,4 +15,4 @@ https://www.gdi-de.org/download/Architektur_GDI-DE_Leitlinien_Langzeitspeicherun
 
 [not explicitly spatial] https://fairdigitalobjectframework.org 
 
-see also https://github.com/DILCISBoard/CITS-Geospatial/wiki/FAIR-Digital-Objects
+For more information, see https://github.com/DILCISBoard/CITS-Geospatial/wiki/FAIR-Digital-Objects
