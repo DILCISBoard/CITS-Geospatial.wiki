@@ -6,6 +6,15 @@ https://www.go-fair.org/today/fair-digital-framework/
     
 - Beginning in August 2019 ... Guided by the FAIR Principles, it was possible to sketch a novel approach that combines the powerful features from both **Digital Objects and Linked Data** yielding the [FAIR Digital Object Framework](https://fairdigitalobjectframework.org/). The FAIR Digital Object has the potential to serve as the “center of the hourglass” for an **emerging Internet of FAIR Data and Services**. It is giving users a definite but minimal standard to build toward, yet also the freedom to choose their own implementation paths.
 
+
+## Joint Statement on FAIR Digital Object Framework (2020)
+
+https://docs.google.com/document/d/11FmDxgncy-LynQqTlvxFProW-i5Il7JBFtp7ELyztlg/edit?usp=sharing
+    
+- The signatories declare that they support the notion of the FAIR Digital Object Framework and**investments for its further specification and implementation**. We also support the building of an international organization to drive the specification and implementation work: (1) to determine an appropriate organizational structure for the FDO work and (2) to complete work on specification and implementations.
+    - Signatories include: Barbara Magagna, **Environment Agency Austria**, 24-01-2020
+
+
 ## FAIR Digital Object Framework Documentation
     
 - Working Draft (This version: 27 October 2022; Date of the first draft: 05 April 2020) https://fairdigitalobjectframework.org/
@@ -26,12 +35,7 @@ https://www.go-fair.org/today/fair-digital-framework/
     
 ![image](https://github.com/DILCISBoard/CITS-Geospatial/assets/590385/745c5e06-4123-45c0-a853-7337c32b2ad8)
 
-# Joint Statement on FAIR Digital Object Framework (2020)
 
-https://docs.google.com/document/d/11FmDxgncy-LynQqTlvxFProW-i5Il7JBFtp7ELyztlg/edit?usp=sharing
-    
-- The signatories declare that they support the notion of the FAIR Digital Object Framework and**investments for its further specification and implementation**. We also support the building of an international organization to drive the specification and implementation work: (1) to determine an appropriate organizational structure for the FDO work and (2) to complete work on specification and implementations.
-    - Signatories include: Barbara Magagna, **Environment Agency Austria**, 24-01-2020
 
 # Fair Digital Objects Forum https://fairdo.org/ 
 
@@ -58,5 +62,3 @@ https://docs.google.com/document/d/11FmDxgncy-LynQqTlvxFProW-i5Il7JBFtp7ELyztlg/
    - Weigel, T., Schwardmann, U., Klump, J., Bendoukha, S., & Quick, R. (2020). **Making Data and Workflows Findable for Machines**. Data Intelligence, 2(1–2), 40–46. https://doi.org/10.1162/dint_a_00026 
    - De Smedt, K., Koureas, D., & Wittenburg, P. (2020). FAIR Digital Objects for Science: From Data Pieces to Actionable Knowledge Units. Publications, 8(2), 21. https://doi.org/10.3390/publications8020021
             
-
-
