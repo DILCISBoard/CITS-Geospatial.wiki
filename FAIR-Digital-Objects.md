@@ -43,12 +43,18 @@ https://fairdo.org/
 
 - The first international conference took place 26-28 October 2022 in Leiden
 - Next event: Berlin 19-21 March 2024 https://fairdo.org/fdof-summit-2024/ at the Museum für Naturkunde Berlin, Leibniz Institute for Evolution and Biodiversity Science.
-- https://fairdo.org/library/
-   - Standardisation and Perspectives for FDOF-DIN/ISO Collaboration https://drive.google.com/file/d/1PxbZQQi7YvIDKUPjaF6v-yW536UQLuo3/view
-            
+
+## Presentations from 2022
+
+https://fairdo.org/library/
+
+- PID and FDO Service Provisioning in an evolving data landscape – a strategy view (Sven Bingert)
+![image](https://github.com/DILCISBoard/CITS-Geospatial/assets/590385/2e8150b4-11b8-409c-9d0f-19336fba08ca)
+
+- Standardisation and Perspectives for FDOF-DIN/ISO Collaboration https://drive.google.com/file/d/1PxbZQQi7YvIDKUPjaF6v-yW536UQLuo3/view
 ![image](https://github.com/DILCISBoard/CITS-Geospatial/assets/590385/77219b67-cb5e-4d58-987a-f0632917c093)
 
-   - Data Infrastructure for the Coming Decades https://drive.google.com/file/d/1HaX\_8BDbuE\_EbyeGriJEQWc7g-8htsWX/view
+- Data Infrastructure for the Coming Decades https://drive.google.com/file/d/1HaX\_8BDbuE\_EbyeGriJEQWc7g-8htsWX/view
 ![image](https://github.com/DILCISBoard/CITS-Geospatial/assets/590385/d306fe12-c8cf-4296-b76a-0170f1499597)
 ![image](https://github.com/DILCISBoard/CITS-Geospatial/assets/590385/ac25ab59-2ede-4842-b61f-c806b0f581e6)
 
