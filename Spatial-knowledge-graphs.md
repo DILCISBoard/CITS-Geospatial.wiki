@@ -39,7 +39,12 @@ Recent initiatives building geospatial knowledge graphs include:
 
 # Archiving Knowledge graphs
 
-RDF triples can simply be archived as CSV, however there are other formats, including: 
+RDF triples can simply be archived as CSV, e.g. in what is known as N-Triples format:
+
+![image source: https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827](https://github.com/DILCISBoard/CITS-Geospatial/assets/590385/932347bf-dc7b-469a-afc0-e86e45508ac6)
+
+
+However there are other formats and guidelines: 
 
 ## [Inspire Guidelines for the RDF encoding of spatial data](https://inspire-eu-rdf.github.io/inspire-rdf-guidelines/)
 
