@@ -41,8 +41,18 @@ Recent initiatives building geospatial knowledge graphs include:
 
 RDF triples can simply be archived as CSV, however there are other formats, including: 
 
-- Exports of the data contained in the EU Knowledge Graph can be accessed under https://data.linkedopendata.eu/ as `.ttl` files. 
-   > **TTL** (pronounced ‘turtle’) stands for “Terse RDF [Triple](https://www.oxfordsemantic.tech/faqs/what-is-a-triple) Language” and is a file format used to express [RDF data](https://www.oxfordsemantic.tech/faqs/what-is-rdf)—a common alternative to **N-Triples**, **JSON-LD**, and **XML** in the RDF space. The format .ttl is a [W3C standard](https://www.oxfordsemantic.tech/faqs/what-is-w3c-what-are-the-w3c-standards-why-do-they-matter) that is described as a [“general-purpose language for representing information in the web”](https://www.w3.org/TR/turtle/). Representing RDF, .ttl files store facts as **triples**, and TriG is an extension of TTL that accepts **quads** (to utilise [named graphs](https://www.oxfordsemantic.tech/faqs/what-is-a-named-graph)). (source: https://www.oxfordsemantic.tech/faqs/what-is-a-ttl-file)
+## [Inspire Guidelines for the RDF encoding of spatial data](https://inspire-eu-rdf.github.io/inspire-rdf-guidelines/)
+
+[RDF 1.1 Concepts and Abstract Syntax](https://inspire-eu-rdf.github.io/inspire-rdf-guidelines/#w3c_rdf11_concepts) defines a data model. It does not define a specific format to encode RDF data. A number of RDF formats exist, serving different purposes.
+
+* Recommendation REC/OWL/encoding/turtle ... INSPIRE RDF data should be encoded in Turtle.
+* Permission PMS/OWL/encoding/other ... INSPIRE RDF data may be encoded in other RDF formats, such as N-Triples and XML.
+
+## Encoding formats
+
+For example, exports of the EU Knowledge Graph can be accessed under https://data.linkedopendata.eu/ as turtle `.ttl` files. 
+
+> **TTL** (pronounced ‘turtle’) stands for “Terse RDF [Triple](https://www.oxfordsemantic.tech/faqs/what-is-a-triple) Language” and is a file format used to express [RDF data](https://www.oxfordsemantic.tech/faqs/what-is-rdf)—a common alternative to **N-Triples**, **JSON-LD**, and **XML** in the RDF space. The format .ttl is a [W3C standard](https://www.oxfordsemantic.tech/faqs/what-is-w3c-what-are-the-w3c-standards-why-do-they-matter) that is described as a [“general-purpose language for representing information in the web”](https://www.w3.org/TR/turtle/). Representing RDF, .ttl files store facts as **triples**, and TriG is an extension of TTL that accepts **quads** (to utilise [named graphs](https://www.oxfordsemantic.tech/faqs/what-is-a-named-graph)). (source: https://www.oxfordsemantic.tech/faqs/what-is-a-ttl-file)
 
 ## Behavior
 
@@ -57,3 +67,7 @@ Challenges for archiving knowledge graphs include:
 
 - Many thesauri are not stable enough for long-term archiving 
 - Graph database exports, e.g., from Neo4J may contain more information than can be represented in RFD triples. However, the [Neosemantics](https://neo4j.com/labs/neosemantics/4.3/introduction/) plugin enables the use of RDF in Neo4j (import and export of RDF, [e.g. in turtle format](https://neo4j.com/labs/neosemantics/4.1/import/#common_params)).
+
+
+
+
