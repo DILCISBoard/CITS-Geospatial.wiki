@@ -14,7 +14,8 @@ Recent initiatives building geospatial knowledge graphs include:
    - Meaningfully connecting information with BP4mc2 practical experiences
    - Linked Data Proxy (LDProxy)
 - GR: GeoQA project buidling **YAGO2geo** https://geoqa.di.uoa.gr 
-
+   - https://yago2geo.di.uoa.gr
+   - Contains administrative data taken from official datasets of three countries: [Greece](http://linkedopendata.gr/dataset/greek-administrative-geography),  [UK](https://www.ordnancesurvey.co.uk/business-and-government/products/boundaryline.html) and [Ireland](https://www.nidirect.gov.uk/campaigns/ordnance-survey-of-northern-ireland). YAGO2geo also contains geospatial information for the every country extracted from [GADM](https://gadm.org/) as well as other types of features, such as lakes and streams, from [OpenStreetMap](https://www.openstreetmap.org/).
 - The **EU knowledge graph** (https://linkedopendata.eu/wiki/The_EU_Knowledge_Graph), e.g. the entry for Austria (https://linkedopendata.eu/wiki/Item:Q16) includes:
    - [coordinate location](https://linkedopendata.eu/wiki/Property:P127) ... the country centroid
    - [locator map image](https://linkedopendata.eu/wiki/Property:P55)
