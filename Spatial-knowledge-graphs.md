@@ -1,3 +1,5 @@
+[There is no single commonly accepted definition of a knowledge graph.](https://en.wikipedia.org/wiki/Knowledge_graph#Definitions)
+
 # Examples
 
 Recent initiatives building geospatial knowledge graphs include:
