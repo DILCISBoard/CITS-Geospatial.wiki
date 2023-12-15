@@ -16,8 +16,10 @@ Recent initiatives building geospatial knowledge graphs include:
 - GR: GeoQA project buidling **YAGO2geo** https://geoqa.di.uoa.gr 
 
 - The **EU knowledge graph** (https://linkedopendata.eu/wiki/The_EU_Knowledge_Graph), e.g. the entry for Austria (https://linkedopendata.eu/wiki/Item:Q16) includes:
-   - the country centroid
+   - [coordinate location](https://linkedopendata.eu/wiki/Property:P127) ... the country centroid
    - [locator map image](https://linkedopendata.eu/wiki/Property:P55)
+   - [geoshape](https://linkedopendata.eu/wiki/Property:P238) ... GeoJSON https://commons.wikimedia.org/wiki/Data:Austria.map
+   - [coordinates of northernmost point](https://linkedopendata.eu/wiki/Property:P201)
    - [coordinates of easternmost point](https://linkedopendata.eu/wiki/Property:P207)
    - [area](https://linkedopendata.eu/wiki/Property:P141)
    - [located in time zone](https://linkedopendata.eu/wiki/Property:P70)
