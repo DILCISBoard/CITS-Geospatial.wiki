@@ -2,19 +2,36 @@
 
 Recent initiatives building geospatial knowledge graphs include:
 
-- US: KnowWhereGraph  https://knowwheregraph.org 
+- US: **KnowWhereGraph** https://knowwheregraph.org 
          (https://www.nsf.gov/awardsearch/showAward?AWD_ID=2033521 and previously 
           https://www.nsf.gov/awardsearch/showAward?AWD_ID=1936677)
-- NL: https://geonovum.github.io/NEN3610-Linkeddata/
-   "4. Review available standards, manuals: 
+   - Public repositories: https://github.com/KnowWhereGraph 
+   - Based on [Ontotext GraphDB](https://www.ontotext.com/blog/graphdb-in-action-putting-the-most-reliable-rdf-database-to-work/) ([proprietary with free version](https://www.ontotext.com/products/graphdb/))
+- NL: https://geonovum.github.io/NEN3610-Linkeddata/ review available standards, manuals: 
    -  Rules for developing ontologies in the Web Ontology Language (OWL)
    - INSPIRE - Guidelines for the RDF encoding of spatial data
    - W3C - Spatial Data on the Web Best Practices 
    - Meaningfully connecting information with BP4mc2 practical experiences
    - Linked Data Proxy (LDProxy)
-- GR: GeoQA project buidling YAGO2geo https://geoqa.di.uoa.gr 
+- GR: GeoQA project buidling **YAGO2geo** https://geoqa.di.uoa.gr 
 
-The EU knowledge graph (https://linkedopendata.eu/wiki/The_EU_Knowledge_Graph) so far is not very spatial, e.g. the entry for Austria (https://linkedopendata.eu/wiki/Item:Q16) only includes the country centroid
+- The **EU knowledge graph** (https://linkedopendata.eu/wiki/The_EU_Knowledge_Graph), e.g. the entry for Austria (https://linkedopendata.eu/wiki/Item:Q16) includes:
+   - the country centroid
+   - [locator map image](https://linkedopendata.eu/wiki/Property:P55)
+   - [coordinates of easternmost point](https://linkedopendata.eu/wiki/Property:P207)
+   - [area](https://linkedopendata.eu/wiki/Property:P141)
+   - [located in time zone](https://linkedopendata.eu/wiki/Property:P70)
+   - [part of](https://linkedopendata.eu/wiki/Property:P297)
+   - [shares border with](https://linkedopendata.eu/wiki/Property:P80)
+   - [highest point](https://linkedopendata.eu/wiki/Property:P178)
+   - [water as percent of area](https://linkedopendata.eu/wiki/Property:P326)
+   - [lowest point](https://linkedopendata.eu/wiki/Property:P196)
+   - [coordinates of westernmost point](https://linkedopendata.eu/wiki/Property:P208)
+   - [contains administrative territorial entity](https://linkedopendata.eu/wiki/Property:P104)
+   - [coordinates of geographic center](https://linkedopendata.eu/wiki/Property:P329)
+   - [NUTS code](https://linkedopendata.eu/wiki/Property:P192)
+   - [GeoNames ID](https://linkedopendata.eu/wiki/Property:P186)
+   - [OSM relation ID](https://linkedopendata.eu/wiki/Property:P47)
 
 
 # Archiving Knowledge graphs
