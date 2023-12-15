@@ -39,7 +39,10 @@ Recent initiatives building geospatial knowledge graphs include:
 
 # Archiving Knowledge graphs
 
-RDF triples can simply be archived as CSV.
+RDF triples can simply be archived as CSV, however there are other formats, including: 
+
+- Exports of the data contained in the EU Knowledge Graph can be accessed under https://data.linkedopendata.eu/ as `.ttl` files. 
+   > **TTL** (pronounced ‘turtle’) stands for “Terse RDF [Triple](https://www.oxfordsemantic.tech/faqs/what-is-a-triple) Language” and is a file format used to express [RDF data](https://www.oxfordsemantic.tech/faqs/what-is-rdf)—a common alternative to **N-Triples**, **JSON-LD**, and **XML** in the RDF space. The format .ttl is a [W3C standard](https://www.oxfordsemantic.tech/faqs/what-is-w3c-what-are-the-w3c-standards-why-do-they-matter) that is described as a [“general-purpose language for representing information in the web”](https://www.w3.org/TR/turtle/). Representing RDF, .ttl files store facts as **triples**, and TriG is an extension of TTL that accepts **quads** (to utilise [named graphs](https://www.oxfordsemantic.tech/faqs/what-is-a-named-graph)). (source: https://www.oxfordsemantic.tech/faqs/what-is-a-ttl-file)
 
 ## Behavior
 
