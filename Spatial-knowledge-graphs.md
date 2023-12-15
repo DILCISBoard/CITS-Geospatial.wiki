@@ -56,5 +56,4 @@ Spatial support is available via GeoSPARQL and [Cypher spatial functions](https:
 Challenges for archiving knowledge graphs include:
 
 - Many thesauri are not stable enough for long-term archiving 
-- Graph DB exports, e.g. from the popular Neo4J database contain more information than can be represented in RFD triples. A RDF compatibility plugin for Neo4J does exist, however, it remains to be determined whether / to what degree this can be helpful for archiving 
-
+- Graph database exports, e.g., from Neo4J may contain more information than can be represented in RFD triples. However, the [Neosemantics](https://neo4j.com/labs/neosemantics/4.3/introduction/) plugin enables the use of RDF in Neo4j (import and export of RDF, [e.g. in turtle format](https://neo4j.com/labs/neosemantics/4.1/import/#common_params)).
