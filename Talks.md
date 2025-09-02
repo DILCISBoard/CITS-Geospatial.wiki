@@ -2,11 +2,11 @@
 
 * [GeoData](https://youtube.com/playlist?list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&si=igHpvA-2cn_3yibQ) playlist (2019-2020) by the [E-ARK Consortium](https://www.youtube.com/@e-ark)
    * [Geoforum online 2020](https://www.youtube.com/watch?v=9XO2tOobLe4&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=1&t=24s&pp=iAQB)
-   * [eArchiving Brussels 2019 - Geographical Data](https://www.youtube.com/watch?v=rbXpJc4jnmM&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=2&pp=iAQB)
-   * [ISO 19165 Metadata model for preservation of Geospatial data](https://www.youtube.com/watch?v=cpndPSzyado&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=3&pp=iAQB)
-   * [Preserving Federal Geodata at NARA](https://www.youtube.com/watch?v=SL6LubJ_UAo&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=4&pp=iAQB)
-   * [eArchiving Solutions for archiving geospatial data](https://www.youtube.com/watch?v=4giaZXfx5iQ&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=5&pp=iAQB)
-   * [Long-Term Preservation Formats for Geospatial Data](https://www.youtube.com/watch?v=lUfYfyghAM4&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=6&pp=iAQB)
+   * [eArchiving Brussels 2019 - Geographical Data](https://www.youtube.com/watch?v=rbXpJc4jnmM&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=2&pp=iAQB) by Rink Kruk
+   * [ISO 19165 Metadata model for preservation of Geospatial data](https://www.youtube.com/watch?v=cpndPSzyado&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=3&pp=iAQB) by Joan Masó
+   * [Preserving Federal Geodata at NARA](https://www.youtube.com/watch?v=SL6LubJ_UAo&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=4&pp=iAQB) by Rebeccah Baker
+   * [eArchiving Solutions for archiving geospatial data](https://www.youtube.com/watch?v=4giaZXfx5iQ&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=5&pp=iAQB) by Gregor Završnik
+   * [Long-Term Preservation Formats for Geospatial Data](https://www.youtube.com/watch?v=lUfYfyghAM4&list=PLQdSXpBtBW4rLos4hJtQaqmPM8C2AFXJE&index=6&pp=iAQB) by Gregor Završnik
 * [E-ARK Pilot Experiences in archiving Natura2000](https://www.youtube.com/watch?v=5te-NEZ5CCI) (2019) by Primoz Kogovsek
 * [Preserving digital geospatial records](https://www.youtube.com/watch?v=03osasGGfV4) (2020) by Gregor Završnik
 * [eArchiving Webinar #17: eArchiving geospatial records: Approaches and benefits](https://www.youtube.com/watch?v=GKjTy1oxT0c) (2021) by Gregor Završnik
