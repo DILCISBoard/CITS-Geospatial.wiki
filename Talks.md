@@ -12,10 +12,10 @@
 * [eArchiving Webinar #17: eArchiving geospatial records: Approaches and benefits](https://www.youtube.com/watch?v=GKjTy1oxT0c) (2021) by Gregor Završnik
 * [Digital geospatial data, a tool for interpretation of our past](https://www.youtube.com/watch?v=QL5N7ny9MgI) (2021) by Gregor Završnik
 * [eArchiving Initiative and DLM Geoforum 2024](https://www.e-ark-foundation.eu/preservation-of-digital-geospatial-records-the-cornerstone-of-europes-digital-decade-workshop/)
-   * Gregor Završnik (Geoarh, Slovenia) & Anita Graser (AIT, Austria): [What is new in CITS Geospatial specifications and how you can contribute?](https://www.e-ark-foundation.eu/wp-content/uploads/2024/06/01_CITS_Geospatial_GeoforumBrussels2024.pdf)
-   * Ivars Bergmanis, Sanita, Krumina (Latvian Geospatial information agency): [Geospatial Heritage digitization project in Latvian Geospatial Information Agency](https://www.e-ark-foundation.eu/wp-content/uploads/2024/06/02_GeospatialHeritageDigitizationProject_Latvia.pdf)
-   * Markus Jobst (Bundesamt für Eich- und Vermessungswesen, Austria): [Preservation of digital Geospatial records: perspectives on future requirements in terms of Service-Oriented Architectures and AI](https://www.e-ark-foundation.eu/wp-content/uploads/2024/06/03_Preservation-of-digital-geospatial-information_DLM-Geoforum_MJobst.pdf)
-   * Dr. Marjan Čeh (University of Ljubljana, Slovenia): [Ontology of Geographic Space – a tool for machine-understandable records](https://www.e-ark-foundation.eu/wp-content/uploads/2024/06/04_UniversalOntologyOfGeographicSpace_GeoforumMay2024_MCeh.pdf)
+   * [What is new in CITS Geospatial specifications and how you can contribute?](https://www.e-ark-foundation.eu/wp-content/uploads/2024/06/01_CITS_Geospatial_GeoforumBrussels2024.pdf) by Gregor Završnik (Geoarh, Slovenia) & Anita Graser (AIT, Austria)
+   * [Geospatial Heritage digitization project in Latvian Geospatial Information Agency](https://www.e-ark-foundation.eu/wp-content/uploads/2024/06/02_GeospatialHeritageDigitizationProject_Latvia.pdf) by Ivars Bergmanis, Sanita, Krumina (Latvian Geospatial information agency)
+   * [Preservation of digital Geospatial records: perspectives on future requirements in terms of Service-Oriented Architectures and AI](https://www.e-ark-foundation.eu/wp-content/uploads/2024/06/03_Preservation-of-digital-geospatial-information_DLM-Geoforum_MJobst.pdf) by Markus Jobst (Bundesamt für Eich- und Vermessungswesen, Austria)
+   * [Ontology of Geographic Space – a tool for machine-understandable records](https://www.e-ark-foundation.eu/wp-content/uploads/2024/06/04_UniversalOntologyOfGeographicSpace_GeoforumMay2024_MCeh.pdf) by Dr. Marjan Čeh (University of Ljubljana, Slovenia)
 
 ## Other
 
