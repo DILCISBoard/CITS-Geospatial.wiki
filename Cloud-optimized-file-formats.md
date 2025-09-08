@@ -5,6 +5,8 @@ Research for: https://github.com/DILCISBoard/CITS-Geospatial/issues/58
 
 ## Raster
 
+Potentially to be added to the [Guideline for CITS Geospatial, Appendix 2 -- Long-Term preservation format Profile for Geospatial Raster data using TIFF](https://citsgeospatial.dilcis.eu/guideline/Guideline_CITS_Geospatial_Appendix_2_v1_1.pdf).
+
 ### [Cloud Optimized GeoTIFF (COG)](https://cogeo.org)
 
 COG is not yet a certified archival format. For example, [GDI-DE](https://wiki.gdi-de.org/spaces/Arch/pages/1078067219/Verzeichnis+GDI-DE+Standards) are listing COG as "under review".
@@ -20,7 +22,7 @@ Creation: COGs can be created using GDAL (but no yet using QGIS, see https://git
 
 [GDI-DE](https://wiki.gdi-de.org/spaces/Arch/pages/1078067219/Verzeichnis+GDI-DE+Standards) does not yet list a cloud optimized format for vector data (last checked 2025-09-08). 
 
-Potential candidates include: 
+Potential candidates to be added to [Guideline for CITS Geospatial, Appendix 1 -- Long-Term preservation format Profile for Geospatial Vector data using GML](https://citsgeospatial.dilcis.eu/guideline/Guideline_CITS_Geospatial_Appendix_2_v1_1.pdf) include: 
 
 
 ### [GeoParquet](https://geoparquet.org)
