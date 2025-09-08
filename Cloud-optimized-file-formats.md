@@ -22,13 +22,11 @@ Creation: COGs can be created using GDAL (but no yet using QGIS, see https://git
 
 Potential candidates include: 
 
+
 ### [GeoParquet](https://geoparquet.org)
 
 Apache Parquet is a powerful column-oriented data format, built from the ground up to as a modern alternative to CSV files. GeoParquet is an incubating [Open Geospatial Consortium (OGC)](https://ogc.org/) standard that adds interoperable geospatial types (Point, Line, Polygon) to Parquet.
 
-### [FlatGeobuf](https://flatgeobuf.org)
-
-A performant binary encoding for geographic data based on [flatbuffers](http://google.github.io/flatbuffers/) that can hold a collection of [Simple Features](https://en.wikipedia.org/wiki/Simple_Features) including circular interpolations as defined by SQL-MM Part 3.
 
 ### [Vector tiles](https://wiki.openstreetmap.org/wiki/Vector_tiles)
 
@@ -38,9 +36,20 @@ There is no official standard yet. "Vector tiles" usually refers to Mapbox Vecto
 
 [MBTiles](https://github.com/mapbox/mbtiles-spec) and [PMTiles](https://github.com/protomaps/PMTiles) are two file formats designed for storing large sets of tiles in a single file. Many tools that create vector tiles support outputting to MBTiles or PMTiles archives.
 
+MVTs are great for rendering but they are relatively expensive to create and it is a lossy format.
+
+
+### [FlatGeobuf](https://flatgeobuf.org)
+
+A performant binary encoding for geographic data based on [flatbuffers](http://google.github.io/flatbuffers/) that can hold a collection of [Simple Features](https://en.wikipedia.org/wiki/Simple_Features) including circular interpolations as defined by SQL-MM Part 3.
+
+FlatGeobuf is lossless and very fast to write especially if a spatial index is not needed.
+
+
 ### [Cloud Optimized Map Tiles (COMTiles)](https://github.com/mactrem/com-tiles)
 
 Based on the ideas of [Cloud Optimized GeoTIFF](https://www.cogeo.org/) and extended for the usage of raster and in particular vector map tilesets. COMTiles are a streamable and read optimized file archive for hosting map tiles at global scale on a cloud object storage.
+
 
 ### GeoFeather
 
