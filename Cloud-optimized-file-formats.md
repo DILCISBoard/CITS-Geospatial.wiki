@@ -13,7 +13,7 @@ Legacy Compatibility: Traditional GIS software is able to treat Cloud Optimized 
 
 COGs can be created using GDAL (but no yet using QGIS, see https://github.com/qgis/QGIS/issues/41949). 
 
-For example, here is IrfanView showing in COG created using GDAL: 
+For example, here is IrfanView showing a COG created using GDAL: 
 
 
 ![alt](https://github.com/user-attachments/assets/252cdd82-01bb-45cf-b487-7b4df400de7b)
