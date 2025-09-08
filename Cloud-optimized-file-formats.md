@@ -18,6 +18,10 @@ Creation: COGs can be created using GDAL (but no yet using QGIS, see https://git
 
 ## Vector
 
+[GDI-DE](https://wiki.gdi-de.org/spaces/Arch/pages/1078067219/Verzeichnis+GDI-DE+Standards) does not yet list a cloud optimized format for vector data (last checked 2025-09-08). 
+
+Potential candidates include: 
+
 ### [GeoParquet](https://geoparquet.org)
 
 Apache Parquet is a powerful column-oriented data format, built from the ground up to as a modern alternative to CSV files. GeoParquet is an incubating [Open Geospatial Consortium (OGC)](https://ogc.org/) standard that adds interoperable geospatial types (Point, Line, Polygon) to Parquet.
@@ -26,9 +30,6 @@ Apache Parquet is a powerful column-oriented data format, built from the ground 
 
 A performant binary encoding for geographic data based on [flatbuffers](http://google.github.io/flatbuffers/) that can hold a collection of [Simple Features](https://en.wikipedia.org/wiki/Simple_Features) including circular interpolations as defined by SQL-MM Part 3.
 
-### GeoFeather
-
-Deprecated according to https://github.com/brendan-ward/geofeather (last checked 2025-09-08).
 
 ### [Vector tiles](https://wiki.openstreetmap.org/wiki/Vector_tiles)
 
@@ -39,3 +40,7 @@ There is no official standard yet. "Vector tiles" usually refers to Mapbox Vecto
 ### [Cloud Optimized Map Tiles (COMTiles)](https://github.com/mactrem/com-tiles)
 
 Based on the ideas of [Cloud Optimized GeoTIFF](https://www.cogeo.org/) and extended for the usage of raster and in particular vector map tilesets. COMTiles are a streamable and read optimized file archive for hosting map tiles at global scale on a cloud object storage.
+
+### GeoFeather
+
+Deprecated according to https://github.com/brendan-ward/geofeather (last checked 2025-09-08).
