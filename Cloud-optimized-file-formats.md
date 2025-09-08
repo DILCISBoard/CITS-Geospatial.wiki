@@ -11,6 +11,8 @@ Legacy Compatibility: Traditional GIS software is able to treat Cloud Optimized 
 
 [GDI-DE](https://wiki.gdi-de.org/spaces/Arch/pages/1078067219/Verzeichnis+GDI-DE+Standards) are listing COG as (under review).
 
+COGs can be created using GDAL (but no yet using QGIS, see https://github.com/qgis/QGIS/issues/41949). 
+
 ## Vector
 
 ### [GeoParquet](https://geoparquet.org)
