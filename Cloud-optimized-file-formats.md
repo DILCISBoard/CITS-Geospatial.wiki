@@ -7,7 +7,7 @@ Research for: https://github.com/DILCISBoard/CITS-Geospatial/issues/58
 
 ### [Cloud Optimized GeoTIFF (COG)](https://cogeo.org)
 
-COGs are not yet a acertified archival format. For example, [GDI-DE](https://wiki.gdi-de.org/spaces/Arch/pages/1078067219/Verzeichnis+GDI-DE+Standards) are listing COG as "under review".
+COG is not yet a certified archival format. For example, [GDI-DE](https://wiki.gdi-de.org/spaces/Arch/pages/1078067219/Verzeichnis+GDI-DE+Standards) are listing COG as "under review".
 
 Legacy Compatibility: Traditional GIS software is able to treat Cloud Optimized GeoTIFFs just like normal GeoTIFFs, so data providers only need to produce one format. 
 
