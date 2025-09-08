@@ -7,11 +7,17 @@ Research for: https://github.com/DILCISBoard/CITS-Geospatial/issues/58
 
 ### [Cloud Optimized GeoTIFF (COG)](https://cogeo.org)
 
-Legacy Compatibility: Traditional GIS software is able to treat Cloud Optimized GeoTIFFs just like normal GeoTIFFs, so data providers need only produce one format.
+Legacy Compatibility: Traditional GIS software is able to treat Cloud Optimized GeoTIFFs just like normal GeoTIFFs, so data providers only need to produce one format. 
 
 [GDI-DE](https://wiki.gdi-de.org/spaces/Arch/pages/1078067219/Verzeichnis+GDI-DE+Standards) are listing COG as (under review).
 
 COGs can be created using GDAL (but no yet using QGIS, see https://github.com/qgis/QGIS/issues/41949). 
+
+For example, here is IrfanView showing in COG created using GDAL: 
+
+
+![alt](https://github.com/user-attachments/assets/252cdd82-01bb-45cf-b487-7b4df400de7b)
+
 
 ## Vector
 
