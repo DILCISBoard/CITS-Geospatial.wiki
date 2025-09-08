@@ -30,12 +30,13 @@ Apache Parquet is a powerful column-oriented data format, built from the ground 
 
 A performant binary encoding for geographic data based on [flatbuffers](http://google.github.io/flatbuffers/) that can hold a collection of [Simple Features](https://en.wikipedia.org/wiki/Simple_Features) including circular interpolations as defined by SQL-MM Part 3.
 
-
 ### [Vector tiles](https://wiki.openstreetmap.org/wiki/Vector_tiles)
 
 [Vector tiles](https://en.wikipedia.org/wiki/Vector_tiles) are a way to deliver geographic data in small chunks to a browser or other client application. Clients must then render the data into a visual representation on the fly, typically with the help of a separate [stylesheet](https://wiki.openstreetmap.org/wiki/Mapbox_styles) that describes how the data should look when it is presented to the user.
 
 There is no official standard yet. "Vector tiles" usually refers to Mapbox Vector Tiles or MVT as defined in the [Mapbox Vector Tile Specification](https://github.com/mapbox/vector-tile-spec). Mapbox also offers a [guide with visuals](https://docs.mapbox.com/data/tilesets/guides/vector-tiles-standards/) explaining how the format works.
+
+[MBTiles](https://github.com/mapbox/mbtiles-spec) and [PMTiles](https://github.com/protomaps/PMTiles) are two file formats designed for storing large sets of tiles in a single file. Many tools that create vector tiles support outputting to MBTiles or PMTiles archives.
 
 ### [Cloud Optimized Map Tiles (COMTiles)](https://github.com/mactrem/com-tiles)
 
