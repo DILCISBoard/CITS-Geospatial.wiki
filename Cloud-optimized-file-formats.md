@@ -2,6 +2,9 @@ Research for: https://github.com/DILCISBoard/CITS-Geospatial/issues/58
 
 * For **raster** data, Cloud Optimized GeoTIFF (COG) is a promising candidate. However, it is not yet certified as archival format.
 * For **vector** data, the best streaming format candidate (e.g. GeoParquet, flatgeobuf, GeoFeather, vector tiles) is still undecided. However, using streaming formats could also be helpful to make it easier to access archived data.
+* For **point clouds**, there are Cloud-Optimized Point Clouds (COPC).
+
+See also: https://guide.cloudnativegeo.org
 
 ## Raster
 
@@ -56,3 +59,13 @@ Based on the ideas of [Cloud Optimized GeoTIFF](https://www.cogeo.org/) and exte
 ### GeoFeather
 
 Deprecated according to https://github.com/brendan-ward/geofeather (last checked 2025-09-08).
+
+
+## Point Clouds
+
+### [Cloud-Optimized Point Clouds (COPC)](https://copc.io/)
+
+Cloud-Optimized Point Cloud (COPC) files are valid LAZ files. (LAZ files are compressed LASER (LAS) files for storing 3-dimensional point cloud data.)
+
+Legacy Compatibility:  COPC files are similar to COGs for GeoTIFFs: Both are valid versions of the original file format but with additional requirements to support cloud-optimized data access. In the case of COGs, there are additional requirements for tiling and overviews. For COPC, data must be organized into a clustered octree with a variable-length record (VLR) describing the octree structure.
+
